@@ -63,16 +63,17 @@
     background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 512 512' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.75' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");
     background-size: 256px;
   }
+  /* Scroll reveal: mirrors /site.css */
   .reveal {
-    opacity: 0; transform: translateY(40px); filter: blur(6px);
-    transition: opacity 1.1s var(--ease-out), transform 1.1s var(--ease-out), filter 1.2s var(--ease-out);
-    will-change: opacity, transform, filter;
+    opacity: 0; transform: translateY(16px);
+    transition: opacity 0.6s var(--ease-out), transform 0.6s var(--ease-out);
+    will-change: opacity, transform;
   }
-  .reveal.visible { opacity: 1; transform: translateY(0); filter: blur(0); }
-  .reveal-d1 { transition-delay: 0.12s; }
-  .reveal-d2 { transition-delay: 0.24s; }
-  .reveal-d3 { transition-delay: 0.38s; }
-  .reveal-d4 { transition-delay: 0.52s; }
+  .reveal.visible { opacity: 1; transform: translateY(0); }
+  .reveal-d1 { transition-delay: 0.06s; }
+  .reveal-d2 { transition-delay: 0.12s; }
+  .reveal-d3 { transition-delay: 0.18s; }
+  .reveal-d4 { transition-delay: 0.24s; }
 
   /* NAV */
   nav {
@@ -268,7 +269,7 @@
   .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
   .card {
     background: var(--surface); border: 1px solid rgba(255,255,255,0.06);
-    border-radius: 20px; padding: 28px 26px; transition: border-color 0.4s, transform 0.4s var(--ease-out);
+    border-radius: 20px; padding: 28px 26px; transition: border-color 0.4s, transform 0.4s var(--ease-out), opacity 0.6s var(--ease-out);
   }
   .card:hover { border-color: rgba(255,90,98,0.3); transform: translateY(-3px); }
   .card-icon { color: var(--coral); line-height: 0; margin-bottom: 16px; }
@@ -356,6 +357,13 @@
   .foot-center a:hover { color: var(--coral); }
   .foot-right { font-size: 12px; color: var(--text-dim); text-align: right; }
   @media (max-width: 768px) { footer { padding: 24px 20px; flex-direction: column; text-align: center; } .foot-right { text-align: center; } }
+
+  /* REDUCED MOTION: mirrors /site.css. Keep last. */
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { animation: none !important; transition-duration: 0.01ms !important; transition-delay: 0s !important; }
+    .reveal { opacity: 1; transform: none; }
+  }
 </style>
 </head>
 <body>
