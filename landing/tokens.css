@@ -1,0 +1,26 @@
+/* Shared design tokens: the only place for text sizes and colours on divera.app.
+   Loaded before the page CSS on every page. */
+:root {
+  /* Type scale. Body, small and label are one size at every width. */
+  --fs-h1: clamp(36px, 5vw, 58px);    /* page title */
+  --fs-h2: clamp(30px, 4vw, 44px);    /* section title */
+  --fs-h3: clamp(20px, 1.9vw, 24px);  /* item title */
+  --fs-body: 17px;
+  --fs-small: 15px;                   /* nav, footer, captions, hints */
+  --fs-label: 13px;                   /* uppercase labels */
+  --lh-body: 1.6;
+  /* Backgrounds mirror iOS DiveraColor / AppColor.Theme */
+  --bg-primary: #0D0D0D;   /* primaryBackground (DiveraColor.background): page */
+  --bg-surface: #161618;   /* surfaceBackground (DiveraColor.surface): informational sections */
+  --bg-secondary: #1F1F21; /* secondaryBackground (DiveraColor.card): sections, cards */
+  --bg-tertiary: #2A2A2E;  /* tertiaryBackground (DiveraColor.cardNested): nested on secondary */
+  --bg: var(--bg-primary); --surface: var(--bg-secondary); --surface-2: var(--bg-tertiary);
+  /* Text: primary for headings and body, secondary for supporting text (7:1 or more on every background). */
+  --text-primary: #EBEBEB; --text-secondary: #B8B8BE;
+  --coral: #FF5A62; --coral-soft: rgba(255,90,98,0.12); --coral-glow: rgba(255,90,98,0.25);
+  --coral-fill: #D9363F;   /* filled buttons: white text on it is 4.6:1 (on --coral it is 3:1) */
+  --positive: #0FBA82;
+  --font-display: 'Galano Grotesque', 'DM Sans', sans-serif;
+  --font-body: 'Geist', 'Instrument Sans', sans-serif;
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}

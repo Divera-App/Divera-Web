@@ -53,6 +53,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Instrument+Sans:wght@400;500;600;700&family=Quicksand:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/tokens.css">
 <link rel="stylesheet" href="/site.css">
 </head>
 <body data-page="home">
@@ -328,7 +329,7 @@
       <textarea name="message" class="pf-input" required placeholder="Cuéntanos..." data-i18n-placeholder="contactMessagePh"></textarea>
     </div>
     <button type="submit" class="pf-submit" data-i18n="contactSubmit">Enviar mensaje</button>
-    <p id="contactError" style="display:none; color:var(--coral); font-size:13px; margin-top:8px; text-align:center;"></p>
+    <p id="contactError" style="display:none; color:var(--coral); font-size:var(--fs-small); margin-top:8px; text-align:center;"></p>
   </form>
   <div class="contact-success" id="contactSuccess">
     <p data-i18n="contactSuccessMsg">Mensaje enviado. Te responderemos pronto.</p>
