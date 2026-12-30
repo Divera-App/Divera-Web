@@ -63,7 +63,9 @@
     const tx = translations[lang];
     document.querySelectorAll('[data-i18n]').forEach(el => {
       const k = el.getAttribute('data-i18n');
-      if (tx[k] !== undefined) el.innerHTML = tx[k];
+      if (tx[k] === undefined) return;
+      // Paragraphs: keep the last two words together so no word sits alone on the last line.
+      el.innerHTML = el.tagName === 'P' ? tx[k].replace(/ ([^\s<>]+)$/, '\u00a0$1') : tx[k];
     });
     document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
       const k = el.getAttribute('data-i18n-placeholder');
