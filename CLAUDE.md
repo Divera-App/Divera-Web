@@ -14,11 +14,12 @@ Marketing landing page (`divera.app`) and Supabase auth-callback pages.
 landing/
   index.html          # Home: hero, AI block, partner strip, four dive moments (sticky phone) → /app/, CTA, contact
   app/                # App features: one showcase per feature (#registro, #comunidad, #especies, #sitios, #planificar, #perfil, #web)
-  ciencia/            # Citizen science: partners, "Qué reconoce Divera", manifesto
+  ciencia/            # Citizen science: partners, researchers (#investigadores), "Qué reconoce Divera", manifesto
+  nosotros/           # About us (footer + /ciencia/ link only, not in the top nav)
   centros/            # Dive-centre pitch (own dictionary + shared nav keys)
-  site.css            # Shared styles for /, /app/, /ciencia/
+  site.css            # Shared styles for /, /app/, /ciencia/, /nosotros/
   site.js             # Shared nav, lang switcher, reveal, per-page title/description
-  nav.js              # Mobile nav menu (all 4 pages, incl. /centros/)
+  nav.js              # Mobile nav menu (all 5 pages, incl. /centros/)
   i18n.js             # Shared es/en/fr/ca dictionary (one key per text)
   privacy/            # Privacy policy
   *.png / *.jpg       # Hero images, app screenshots, logos
@@ -60,7 +61,7 @@ wrangler.jsonc        # Cloudflare config
 ## Workflow
 
 1. Edit files directly. No install, no build, no lint.
-2. Serve `landing/` locally and check `/`, `/app/`, `/ciencia/`, `/centros/` in each language (`?lang=en|es|fr|ca`).
+2. Serve `landing/` locally and check `/`, `/app/`, `/ciencia/`, `/nosotros/`, `/centros/` in each language (`?lang=en|es|fr|ca`).
 3. Commit + push to `main` → Cloudflare auto-deploys.
 4. Verify on `divera.app` after deploy.
 
