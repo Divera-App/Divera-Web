@@ -116,7 +116,7 @@
     padding: 9px 22px; border-radius: 100px; background: var(--coral-fill); color: #fff !important;
     font-size: var(--fs-small); font-weight: 600; text-decoration: none;
     border: 0.5px solid transparent; box-shadow: 0 4px 18px var(--coral-glow);
-    transition: all 0.3s var(--ease-out); letter-spacing: -0.2px;
+    transition: all 0.3s var(--ease-out); letter-spacing: 0;
   }
   .nav-cta:hover { box-shadow: 0 6px 28px var(--coral-glow); transform: translateY(-1px); }
   .lang-switcher { position: relative; }
@@ -184,9 +184,9 @@
   @media (max-width: 380px) {
     nav { padding: 0 8px; }
     .nav-full-logo { height: 18px; }
-    .nav-right a.nav-cta { padding: 8px 10px; margin-left: 2px; letter-spacing: -0.4px; }
+    .nav-right a.nav-cta { padding: 8px 10px; margin-left: 2px; letter-spacing: 0; }
     .lang-btn { padding: 6px 4px; }
-    body .btn-primary { letter-spacing: -0.6px; padding-left: 6px; padding-right: 6px; }
+    body .btn-primary { letter-spacing: 0; padding-left: 6px; padding-right: 6px; }
   }
 
   /* SHARED */
@@ -199,16 +199,16 @@
   @media (max-width: 768px) { .wrap { padding: 0 20px; } }
   .btn-primary {
     display: inline-block; padding: 15px 34px; border-radius: 100px; background: var(--coral-fill); color: #fff;
-    font-size: var(--fs-body); font-weight: 600; text-decoration: none; border: none; cursor: pointer;
-    font-family: var(--font-body); letter-spacing: -0.3px;
+    font-size: var(--fs-button); font-weight: 600; text-decoration: none; border: none; cursor: pointer;
+    font-family: var(--font-body); letter-spacing: 0;
     transition: all 0.4s var(--ease-out); box-shadow: 0 0 40px rgba(255,90,98,0.18);
   }
   .btn-primary:hover { transform: translateY(-3px) scale(1.02); box-shadow: 0 16px 48px var(--coral-glow); }
   .btn-ghost {
     display: inline-block; padding: 15px 34px; border-radius: 100px; background: transparent; color: var(--text-secondary);
-    font-size: var(--fs-body); font-weight: 500; text-decoration: none;
+    font-size: var(--fs-button); font-weight: 500; text-decoration: none;
     border: 0.5px solid rgba(255,255,255,0.1); transition: all 0.4s var(--ease-out);
-    font-family: var(--font-body); letter-spacing: -0.3px;
+    font-family: var(--font-body); letter-spacing: 0;
   }
   .btn-ghost:hover { color: var(--text-primary); border-color: rgba(255,255,255,0.2); background: rgba(255,255,255,0.04); transform: translateY(-2px); }
 
@@ -311,16 +311,16 @@
   .pf-input {
     padding: 13px 18px; border-radius: 12px;
     background: rgba(255,255,255,0.04); border: 0.5px solid rgba(255,255,255,0.1);
-    color: var(--text-primary); font-size: var(--fs-body); font-family: var(--font-body);
-    outline: none; transition: border-color 0.3s; letter-spacing: -0.2px; width: 100%;
+    color: var(--text-primary); font-size: var(--fs-field); font-family: var(--font-body);
+    outline: none; transition: border-color 0.3s; letter-spacing: 0; width: 100%;
   }
   .pf-input::placeholder { color: var(--text-secondary); }
   .pf-input:focus { border-color: rgba(255,90,98,0.4); }
   .pf-submit {
     width: 100%; padding: 14px 32px; border-radius: 100px;
     background: rgba(255,255,255,0.08); border: 0.5px solid rgba(255,255,255,0.1);
-    color: var(--text-primary); font-size: var(--fs-body); font-weight: 600;
-    font-family: var(--font-body); cursor: pointer; transition: all 0.3s var(--ease-out); letter-spacing: -0.2px;
+    color: var(--text-primary); font-size: var(--fs-button); font-weight: 600;
+    font-family: var(--font-body); cursor: pointer; transition: all 0.3s var(--ease-out); letter-spacing: 0;
   }
   .pf-submit:hover { background: rgba(255,255,255,0.12); transform: translateY(-1px); }
   .pf-fine { font-size: var(--fs-small); color: var(--text-secondary); margin-top: 12px; text-align: center; }

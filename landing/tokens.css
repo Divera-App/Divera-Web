@@ -7,6 +7,8 @@
   --fs-h3: clamp(20px, 1.9vw, 24px);  /* item title */
   --fs-body: 17px;
   --fs-small: 15px;                   /* nav, footer, captions, hints */
+  --fs-button: 15px;                  /* bold, so one step under the body */
+  --fs-field: 15px;                   /* inputs and placeholders */
   --fs-label: 13px;                   /* uppercase labels */
   --lh-body: 1.6;
   /* Backgrounds mirror iOS DiveraColor / AppColor.Theme */
@@ -18,9 +20,11 @@
   /* Text: primary for headings and body, secondary for supporting text (7:1 or more on every background). */
   --text-primary: #EBEBEB; --text-secondary: #B8B8BE;
   --coral: #FF5A62; --coral-soft: rgba(255,90,98,0.12); --coral-glow: rgba(255,90,98,0.25);
-  --coral-fill: #D9363F;   /* filled buttons: white text on it is 4.6:1 (on --coral it is 3:1) */
+  --coral-fill: var(--coral); /* filled buttons use the brand coral, like the apps (white text is 3:1) */
   --positive: #0FBA82;
   --font-display: 'Galano Grotesque', 'DM Sans', sans-serif;
   --font-body: 'Geist', 'Instrument Sans', sans-serif;
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
 }
+/* iOS zooms the page when a focused field is under 16px. */
+@media (pointer: coarse) { :root { --fs-field: 16px; } }
