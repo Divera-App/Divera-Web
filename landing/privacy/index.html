@@ -120,7 +120,7 @@
   <h2>1. Information We Collect</h2>
   <p>We collect the information you give us: your name, email address, profile picture, certifications and insurance details you add, dive logs, photos and other content you share.</p>
   <p><strong>Location</strong></p>
-  <p>With your permission, we use your device's location to show nearby dive sites and dive centers. Location is only accessed when you use map features and is not tracked in the background.</p>
+  <p>With your permission, we use your device's location, precise or approximate as you choose, for the features that need it, for example to show what is near you, to help you plan a dive and to place your dives and sightings. We use it only while you use the App, never in the background. You can change this at any time in your device settings.</p>
   <p><strong>Imported dives</strong></p>
   <p>If you import dives from a dive computer or a file, we store the dive data it contains, such as depth, temperature, time and location.</p>
   <p><strong>Analytics and crash reports</strong></p>
@@ -133,7 +133,7 @@
   <ul>
     <li>To provide the App's features, including AI species identification and your dive log</li>
     <li>Only if you give us your permission, to train and improve Divera's species identification with the photos and videos you upload and your answers on AI fish identifications, based on your consent (GDPR Art. 6(1)(a)); this is optional and off until you say yes, as described below</li>
-    <li>Only if you give us your permission, to identify species in your photos and videos with Google Gemini, based on your consent (GDPR Art. 6(1)(a)); this is optional, as described in section 4</li>
+    <li>Only if you give us your permission, to analyse the photos, videos and texts that you ask Divera to process with Google Gemini, based on your consent (GDPR Art. 6(1)(a)); this is optional, as described in section 4</li>
     <li>To display your dives, sightings and the content you choose to share</li>
     <li>To show you dive sites and dive centers near your location</li>
     <li>To manage bookings you make with dive centers</li>
@@ -151,7 +151,7 @@
   <p>This is off until you say yes. We ask you when you publish a dive with photos or videos, and you can change your answer at any time in your profile settings. One permission covers the photos and videos already in your account, the ones you upload in the future, and your answers on AI fish identifications. Saying no does not affect any other Divera feature. If you turned on the earlier "Help improve fish ID" option and have not answered this new question, that option covers only your answers on AI fish identifications, not your photos or videos.</p>
   <p>You can withdraw your permission at any time in your profile settings, or by email to <a href="mailto:divera.app@gmail.com">divera.app@gmail.com</a> from the address of your Divera account. After you withdraw it, we do not use your photos, videos, sighting data or answers for any further training, and we remove them from our training datasets within one month. Withdrawing your permission does not affect the lawfulness of the use we made of them before you withdrew it. A model that is already trained is not changed and does not contain your photos or videos as files.</p>
   <p>A photo that you share with MINKA is public there. We may use MINKA's public photos to train our models, and yours can be among them, also if you said no to this question or withdrew your permission.</p>
-  <p>We keep a record of your answers on AI training and on Google Gemini (see section 4): yes or no, the date, whether you gave it when publishing a dive, when identifying species, in the settings or by email, the version of the question and, when you answer in Divera, the platform and the app version. This record is the proof of your choice.</p>
+  <p>We keep a record of your answers on AI training and on Google Gemini (see section 4): yes or no, the date, whether you gave it when publishing a dive, when using Google Gemini, in the settings or by email, the version of the question and, when you answer in Divera, the platform and the app version. This record is the proof of your choice.</p>
 
   <h2>3. Information Sharing</h2>
   <p>We do not sell your personal data. We share data only in these cases:</p>
@@ -168,21 +168,22 @@
   <ul>
     <li><strong>Supabase:</strong> sign-in, database and file storage. Our data is hosted in Zurich, Switzerland.</li>
     <li><strong>Railway:</strong> hosts our API servers.</li>
-    <li><strong>Google Gemini:</strong> identifies species in your photos and videos, only if you give us your permission, as described below.</li>
+    <li><strong>Google Gemini:</strong> analyses the photos, videos and texts that you ask Divera to process, only if you give us your permission, as described below.</li>
     <li><strong>Firebase Analytics and Crashlytics (Google):</strong> usage analytics and crash reports, only if you accept them.</li>
     <li><strong>Firebase Analytics (Google Analytics 4), by Google Ireland Limited and Google LLC:</strong> Dashboard usage analytics, only if you accept them. Advertising features and ad signals are off.</li>
     <li><strong>Sentry (Functional Software, Inc.):</strong> error monitoring on our servers and on the Dashboard. Sentry receives no analytics.</li>
     <li><strong>Resend:</strong> sends account and service emails.</li>
     <li><strong>Stripe:</strong> online payments to dive centers that accept them. Card details are entered with Stripe and never reach Divera.</li>
-    <li><strong>Apple Maps and Google Maps:</strong> display maps; the map provider receives your IP address and the map area you view.</li>
+    <li><strong>Apple Maps and Google Maps:</strong> display maps; the map provider receives your IP address and the map area you view. Google also receives the places you search for.</li>
     <li><strong>Sign in with Apple and Google Sign-In:</strong> only if you choose to sign in with them.</li>
   </ul>
   <p>Some providers may process data outside the European Economic Area. When they do, the transfer is covered by appropriate safeguards, such as the EU Standard Contractual Clauses. Google LLC and Functional Software, Inc. may process data in the United States; these transfers rely on the EU-US Data Privacy Framework or the EU Standard Contractual Clauses.</p>
   <p><strong>Google Gemini (optional)</strong></p>
+  <p>Only if you give us your permission, we use Google Gemini to analyse the photos, videos and texts that you ask Divera to process, for example to identify species or to find a place to dive. For texts, we send only the text and lists from our own catalogue, never your name, email, account ID or position. Do not include personal data in these texts.</p>
   <p>When you ask Divera to identify species in your photos and videos, we can send them through our servers to Google's Gemini API, only if you give us your permission. You must be 18 or older to use Google Gemini. On iPhone, when you ask the App to identify species in your photos, our own model usually runs first on your device, and we send to Google Gemini the photos that it cannot identify, or that you choose to send. In regions that our model does not cover, and for videos and the photos you identify together with them, the iPhone App uses Google Gemini directly. On Android, identification of photos and videos always uses Google Gemini. On the web, our own model on our servers can suggest species when you choose your photos, and we send your photos to Google Gemini only when you select "Identify species". Live species detection in the camera runs on your device and sends no images. Legal basis: your consent (GDPR Art. 6(1)(a)).</p>
   <p>Google receives a reduced copy of each photo, without its metadata (EXIF), or up to 15 still images taken from your videos, never the video file. <strong>We also send the place of the dive, when we have it:</strong> the name, region and coordinates of the dive site or, without a dive site, the region and an approximate position (rounded to about 1 km). With it we send a list of species common in that place and the language of your account. We may also send the season and the time of day of the dive. For videos, we also send how many fish our detector found and where in the image. We do not send your name, email, account ID, IP address, dive ID, notes, buddies or equipment.</p>
   <p>Google may use what we send and the results to improve its products and its AI, and human reviewers may see them. Avoid photos and videos that show people.</p>
-  <p>We ask you before the first photo or video goes to Google Gemini, and you can change your answer at any time in your profile settings. If you say no, we send nothing to Google Gemini, you still see any results of our own model and you can add species yourself. If you turn it off later, we stop sending photos and videos; this does not affect the lawfulness of the use before that, and it does not take back what was already sent.</p>
+  <p>We ask you before the first photo, video or text goes to Google Gemini, and you can change your answer at any time in your profile settings. If you say no, we send nothing to Google Gemini, you still see any results of our own model and you can add species yourself. If you turn it off later, we stop sending photos, videos and texts; this does not affect the lawfulness of the use before that, and it does not take back what was already sent.</p>
   <p>Earlier versions of the App do not ask this question: there, the photo or video is sent to Google Gemini when you ask for an identification.</p>
 
   <h2>5. Citizen Science and Research Partners</h2>
@@ -209,7 +210,7 @@
   <p>We implement industry-standard security measures, including encryption in transit and at rest, to protect your information from unauthorized access, alteration, or destruction. However, no method of electronic transmission or storage is 100% secure.</p>
 
   <h2>8. Your Rights</h2>
-  <p>You can access, correct, obtain a copy of, or delete your personal data, object to or restrict certain processing (for example, you can unlink your RedPROMAR account), and withdraw any consent at any time, including sharing a sighting with MINKA or LIFE PinnaCare, which you can turn off on the sighting, sharing a dive with BlueDOT, which you can turn off on the dive or for all future dives, the use of your photos, videos and answers to train our species identification, which you can turn off in your profile settings (see section 2), the use of Google Gemini to identify species, which you can also turn off in your profile settings (see section 4), and analytics, which you can turn off in the App settings and, on the Dashboard, with the "Analytics settings" link at the bottom of the Dashboard. You can delete your account from the App settings or on our <a href="/account-deletion">account deletion page</a>. To exercise any other right, contact us at the address below.</p>
+  <p>You can access, correct, obtain a copy of, or delete your personal data, object to or restrict certain processing (for example, you can unlink your RedPROMAR account), and withdraw any consent at any time, including sharing a sighting with MINKA or LIFE PinnaCare, which you can turn off on the sighting, sharing a dive with BlueDOT, which you can turn off on the dive or for all future dives, the use of your photos, videos and answers to train our species identification, which you can turn off in your profile settings (see section 2), the use of Google Gemini, which you can also turn off in your profile settings (see section 4), and analytics, which you can turn off in the App settings and, on the Dashboard, with the "Analytics settings" link at the bottom of the Dashboard. You can delete your account from the App settings or on our <a href="/account-deletion">account deletion page</a>. To exercise any other right, contact us at the address below.</p>
   <p>If you are in the EU, you can also lodge a complaint with your data protection authority; in Spain, the Agencia Española de Protección de Datos (<a href="https://www.aepd.es" rel="noopener">aepd.es</a>).</p>
 
   <h2>9. Data Retention</h2>
