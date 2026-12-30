@@ -91,6 +91,8 @@
     flex-wrap: wrap; gap: 16px;
   }
   .foot-left { display: flex; align-items: center; gap: 8px; }
+  .foot-center a { font-size: 12px; color: var(--text-dim); text-decoration: none; }
+  .foot-center a:hover { color: var(--coral); }
   .foot-right { display: flex; flex-direction: column; align-items: flex-end; gap: 4px; text-align: right; }
   .foot-right span { font-size: 12px; color: var(--text-dim); letter-spacing: -0.2px; }
   .foot-tagline { font-size: 11px; color: rgba(255,255,255,0.28); letter-spacing: -0.1px; }
@@ -161,6 +163,9 @@
 <footer>
   <div class="foot-left">
     <img src="../logo-full.png" alt="Divera" style="height:20px;width:auto;display:block;opacity:0.7;">
+  </div>
+  <div class="foot-center">
+    <a href="/nosotros/?lang=en">About us</a>
   </div>
   <div class="foot-right">
     <p class="foot-tagline">From Spain. Built by divers, for divers.</p>
