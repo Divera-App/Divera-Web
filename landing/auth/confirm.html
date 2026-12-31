@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex, nofollow">
 <meta name="referrer" content="no-referrer">
-<title>Email confirmed — Divera</title>
+<title>Continue in the app — Divera</title>
 <!-- The URL can carry a session token. This page loads nothing from other
      hosts, removes the token from the address bar and never passes it on.
      The CSP for these pages is in /_headers. -->
@@ -39,15 +39,18 @@
     display: inline-block; margin-top: 28px; padding: 14px 28px; border-radius: 12px;
     background: #FF5A62; color: #fff; font-size: 15px; font-weight: 600; text-decoration: none;
   }
+  .help { margin-top: 16px; }
+  .help a { color: #FF5A62; }
   [hidden] { display: none; }
 </style>
 </head>
 <body>
 <main>
   <img class="logo" src="/divera-logo.png" alt="Divera">
-  <h1 id="title">Email confirmed</h1>
-  <p id="text">Your email address is confirmed. Open the Divera app on your phone and log in.</p>
+  <h1 id="title">Continue in the app</h1>
+  <p id="text">Open Divera on your phone and log in to continue.</p>
   <a id="open-app" class="btn" href="/" hidden>Open Divera app</a>
+  <p id="get-app" class="help" hidden>If nothing opens, <a href="https://apps.apple.com/app/id6759156407">get Divera on the App Store</a>.</p>
 </main>
 <script>
   (function () {
@@ -58,6 +61,13 @@
       title.textContent = 'Link invalid or expired';
       text.textContent = 'This confirmation link is invalid or has already been used. Open the Divera app and try to log in, or ask for a new confirmation email.';
       document.title = 'Link invalid or expired — Divera';
+    }
+    // Say it worked only when Supabase says so: a session in the fragment, or
+    // a code in the query. Any other URL keeps the neutral text above.
+    else if (authResult.get('access_token') || authQuery.get('code')) {
+      title.textContent = 'Email confirmed';
+      text.textContent = 'Your email address is confirmed. Open the Divera app on your phone and log in.';
+      document.title = 'Email confirmed — Divera';
     }
 
     // A https://divera.app link does not open the app from a page on the same
@@ -73,6 +83,7 @@
     } else if (isIOS) {
       link.href = 'divera://open';
       link.hidden = false;
+      document.getElementById('get-app').hidden = false;
     }
   })();
 </script>

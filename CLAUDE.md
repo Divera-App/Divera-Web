@@ -21,14 +21,15 @@ landing/
   site.js             # Shared nav, lang switcher, reveal, per-page title/description
   nav.js              # Mobile nav menu (all 5 pages, incl. /centros/)
   i18n.js             # Shared es/en/fr/ca dictionary (one key per text)
+  auth/               # Auth pages on divera.app: reset-password/, confirm.html, confirm-email-change.html
   privacy/            # Privacy policy
   *.png / *.jpg       # Hero images, app screenshots, logos
   *.otf               # Galano Grotesque font files
   sitemap.xml
   robots.txt
   _headers            # Cloudflare Pages response headers
-auth/
-  confirm.html        # Supabase email-confirmation landing page
+auth/                 # Old auth pages (GitHub Pages) + Supabase email templates
+  confirm.html, confirm-email-change.html   # Stay live until the redirect URLs switch to divera.app/auth/*; emails already sent link here
 wrangler.jsonc        # Cloudflare config
 ```
 
